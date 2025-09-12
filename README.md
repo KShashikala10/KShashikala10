@@ -65,8 +65,10 @@
 ---
 
 ## 🎓 Certifications & Achievements  
-✅ Google Cloud: Data Analytics Fundamentals (BigQuery, Data Studio)  
-✅ Infosys Springboard: Data Science, SQL Basics, Power BI  
+✅ Google Cloud Certification: Data Analytics Fundamentals (BigQuery, Data Studio)
+✅ Oracle Certification: Oracle Cloud Infrastructure 2025 Ceritified Data Science Professional
+✅ CISCO Cerification: Data Analytics Essentials
+✅ Infosys Springboard: Data Science, SQL Basics, Power BI 
 🏆 Hackathons: BITM Hackathon + 2 Inter-college Hackathons  
 
 ---
