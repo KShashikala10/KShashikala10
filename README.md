@@ -1,10 +1,11 @@
+
 <!-- Profile Banner -->
 <img src="https://raw.githubusercontent.com/halfrost/halfrost/master/icons/header_.png" alt="banner" />
 
 <!-- Typing Effect -->
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FF5733&width=600&lines=Data+Science+Student;Machine+Learning+Enthusiast;Python+%7C+SQL+%7C+PowerBI+%7C+Tableau;Cloud+Explorer+%7C+Google+Cloud+Platform;Turning+Data+into+Actionable+Insights)](https://git.io/typing-svg)
 
-# 👩‍💻 Hi, I'm K Shashikala  
+# 👩‍💻 About Me  
 
 🎓 **Data Science Student** | 💡 Passionate about **Machine Learning, Data Visualization & Cloud Technologies**  
 🌐 Exploring Data with **Python, Power BI, SQL, Excel, Tableau, MongoDB & Google Cloud Platform**  
@@ -20,7 +21,7 @@
 
 ---
 
-## ⚡ Tech Stack  
+## 🛠️ Skills & Tools  
 
 ### 🖥️ Programming Languages  
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)  
@@ -39,6 +40,35 @@
 
 ---
 
+## 🚀 Projects  
+
+- **[Inventory & Supply Chain Analysis | Power BI Dashboard](https://github.com/KShashikala10/Inventory-SupplyChain-Analysis)**  
+   ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=PowerBI&logoColor=black)  
+   ![DAX](https://img.shields.io/badge/DAX-025E8C?style=flat&logo=Microsoft&logoColor=white)  
+   ![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=flat&logo=microsoft-excel&logoColor=white)  
+   📌 Designed and developed interactive **Power BI dashboards** with advanced **DAX** and **Power Query** to analyze business performance.  
+   📌 Transformed raw datasets into actionable insights by creating **KPIs, drill-through reports, and forecasting models**.  
+   📌 Delivered **executive-level data visualization and storytelling** to support **strategic, data-driven decision-making**.
+  
+
+- **[Rice Crop Yield & Protein Deficiency Prediction](https://github.com/KShashikala10/Rice-Crop-Yield-Prediction)**  
+   ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)  
+   ![Machine Learning](https://img.shields.io/badge/ML-025E8C?style=flat&logo=scikitlearn&logoColor=orange)  
+   📌 Applied regression techniques to predict **rice crop yields** and detect **protein deficiencies**.  
+   📌 Improved prediction accuracy by **20%**, supporting **agricultural productivity decisions**.  
+
+---
+
+## 🎓 Certifications & Achievements  
+
+- ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Data%20Analytics%20Fundamentals-blue?logo=googlecloud&logoColor=white)  
+- ![Oracle](https://img.shields.io/badge/Oracle%20Cloud-Data%20Science%20Professional-red?logo=oracle&logoColor=white)  
+- ![Cisco](https://img.shields.io/badge/Cisco-Data%20Analytics%20Essentials-blue?logo=cisco&logoColor=white)  
+- ![Infosys](https://img.shields.io/badge/Infosys%20Springboard-Data%20Science%20%7C%20SQL%20%7C%20Power%20BI-orange?logo=leanpub&logoColor=white)  
+- 🏆 Hackathons: BITM Hackathon + 2 Inter-college Hackathons  
+
+---
+
 ## 📊 GitHub Stats  
 ![](https://github-readme-stats.vercel.app/api?username=KShashikala10&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>  
 ![](https://github-readme-streak-stats.herokuapp.com/?user=KShashikala10&theme=radical&hide_border=false)<br/>  
@@ -51,32 +81,11 @@
 
 ---
 
-## 🚀 Projects  
-
-- **Hotel Booking Analysis**  
-   📌 Analyzed 30,000+ hotel bookings using Python (Pandas, Matplotlib).  
-   📌 Built an **85% accurate logistic regression model** to predict cancellations.  
-   📌 Delivered insights to improve pricing and planning strategies.  
-
-- **Rice Crop Yield & Protein Deficiency Prediction**  
-   📌 Applied regression techniques to predict rice crop yields and detect protein deficiencies.  
-   📌 Improved prediction accuracy by **20%**, supporting agricultural productivity decisions.  
-
----
-
-## 🎓 Certifications & Achievements  
-✅ Google Cloud Certification: Data Analytics Fundamentals (BigQuery, Data Studio)
-✅ Oracle Certification: Oracle Cloud Infrastructure 2025 Ceritified Data Science Professional
-✅ CISCO Cerification: Data Analytics Essentials
-✅ Infosys Springboard: Data Science, SQL Basics, Power BI 
-🏆 Hackathons: BITM Hackathon + 2 Inter-college Hackathons  
-
----
-
 ## ✨ Fun Fact  
-💡 *“I believe data has a story to tell, and I love being the storyteller!”*  
+💡 *“Data has a story to tell, and I love being its storyteller 📊✨”*  
 
 ---
 
-<!-- Footer Banner -->
-<img src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" alt="fun gif" width="100%" />
+![Profile Views](https://komarev.com/ghpvc/?username=KShashikala10&label=Profile%20Views&color=ff69b4&style=flat)  
+![KShashikala's Graph](https://github-readme-activity-graph.vercel.app/graph?username=KShashikala10&theme=radical)  
+```
