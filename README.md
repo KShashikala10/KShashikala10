@@ -1,61 +1,72 @@
-
 <!-- Profile Banner -->
-<img src="https://raw.githubusercontent.com/halfrost/halfrost/master/icons/header_.png" alt="banner" />
+<img src="https://raw.githubusercontent.com/halfrost/halfrost/master/icons/header_.png" />
 
-<!-- Typing Effect -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FF5733&width=600&lines=Data+Science+Student;Machine+Learning+Enthusiast;Python+%7C+SQL+%7C+PowerBI+%7C+Tableau;Cloud+Explorer+%7C+Google+Cloud+Platform;Turning+Data+into+Actionable+Insights)](https://git.io/typing-svg)
+<!-- Typing Animation -->
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F0FF&width=700&lines=Data+Science+Undergraduate;Machine+Learning+Enthusiast;Python+%7C+SQL+%7C+Power+BI;Turning+Data+Into+Actionable+Insights)](https://git.io/typing-svg)
 
-# 👩‍💻 About Me  
+# 🌙 About Me  
+I am a **Data Science Undergraduate** skilled in Python, SQL, Power BI, Excel, and ML fundamentals.  
+I enjoy transforming raw data into **meaningful insights**, building **predictive models**, and designing **interactive dashboards**.
 
-🎓 **Data Science Student** | 💡 Passionate about **Machine Learning, Data Visualization & Cloud Technologies**  
-🌐 Exploring Data with **Python, Power BI, SQL, Excel, Tableau, MongoDB & Google Cloud Platform**  
-🚀 Transforming raw data into **actionable insights** & building **predictive models**  
-
----
-
-## 🌐 Connect with Me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/k-shashikala-851283358?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) 
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/KShashikala10) 
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/shashikala2928)  
-📧 Email: **shashikala2928@gmail.com**
+✔ Passion for **Analytics & Machine Learning**  
+✔ Experienced in **EDA, Data Cleaning, Dashboarding**  
+✔ Cloud Exposure: **Google Cloud (BigQuery, Data Studio)**  
 
 ---
 
 ## 🛠️ Skills & Tools  
 
-### 🖥️ Programming Languages  
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)  
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)  
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)  
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=database&logoColor=white)  
+### 🖥️ Programming & Analytics  
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=database&logoColor=white)
+![R (Basics)](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 
 ### 📊 Data Visualization & BI Tools  
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black)  
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)  
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=Microsoft-Excel&logoColor=white)  
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=Microsoft-Excel&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=google-sheets&logoColor=white)
 
-### ☁️ Cloud & Databases  
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)  
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)  
+### 📈 Statistics & Machine Learning  
+![Descriptive Stats](https://img.shields.io/badge/Descriptive%20Stats-1A1A1A?style=for-the-badge&logo=python&logoColor=00F0FF)
+![Regression](https://img.shields.io/badge/Regression-0A0A0A?style=for-the-badge&logo=scikitlearn&logoColor=orange)
+![Clustering](https://img.shields.io/badge/Clustering-0A0A0A?style=for-the-badge&logo=scikitlearn&logoColor=00F0FF)
+![EDA](https://img.shields.io/badge/EDA-111111?style=for-the-badge&logo=python&logoColor=ff2d95)
+
+### ☁️ Cloud & Data Tools  
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Data Studio](https://img.shields.io/badge/Data%20Studio-4285F4?style=for-the-badge&logo=google-analytics&logoColor=white)
+![Excel Automation](https://img.shields.io/badge/Excel%20Automation-0F7B3E?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
+### 📁 Data Handling  
+![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning-1A1A1A?style=for-the-badge&logo=wpexplorer&logoColor=00F0FF)
+![Reporting Automation](https://img.shields.io/badge/Reporting%20Automation-1B1B1B?style=for-the-badge&logo=powerbi&logoColor=yellow)
+![Pivot Tables](https://img.shields.io/badge/Pivot%20Tables-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![VLOOKUP](https://img.shields.io/badge/VLOOKUP-1A7336?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
 ---
 
-## 🚀 Projects  
+## 🚀 Featured Projects  
 
-- **[Inventory & Supply Chain Analysis | Power BI Dashboard](https://github.com/KShashikala10/Inventory-SupplyChain-Analysis)**  
-   ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=PowerBI&logoColor=black)  
-   ![DAX](https://img.shields.io/badge/DAX-025E8C?style=flat&logo=Microsoft&logoColor=white)  
-   ![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=flat&logo=microsoft-excel&logoColor=white)  
-   📌 Designed and developed interactive **Power BI dashboards** with advanced **DAX** and **Power Query** to analyze business performance.  
-   📌 Transformed raw datasets into actionable insights by creating **KPIs, drill-through reports, and forecasting models**.  
-   📌 Delivered **executive-level data visualization and storytelling** to support **strategic, data-driven decision-making**.
-  
+### 🔹 Customer Churn Analysis (SQL • Python • Power BI)
+📌 Built end-to-end churn analytics pipeline  
+📌 Automated reporting → **30% less manual effort**  
+📌 Insights improved retention by **20%**
 
-- **[Rice Crop Yield & Protein Deficiency Prediction](https://github.com/KShashikala10/Rice-Crop-Yield-Prediction)**  
-   ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)  
-   ![Machine Learning](https://img.shields.io/badge/ML-025E8C?style=flat&logo=scikitlearn&logoColor=orange)  
-   📌 Applied regression techniques to predict **rice crop yields** and detect **protein deficiencies**.  
-   📌 Improved prediction accuracy by **20%**, supporting **agricultural productivity decisions**.  
+---
+
+### 🔹 Rice Crop Yield & Protein Deficiency Prediction (Python • ML)
+📌 Regression-based yield prediction  
+📌 Accuracy improved by **20%** via preprocessing  
+📌 Useful for agricultural forecasting  
+
+---
+
+### 🔹 Inventory & Supply Chain Dashboard (Power BI)
+📌 KPI-driven executive dashboard  
+📌 Built using **DAX**, **Power Query**, and advanced visual analytics  
+📌 Supports operational decision-making  
 
 ---
 
@@ -63,29 +74,30 @@
 
 - ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Data%20Analytics%20Fundamentals-blue?logo=googlecloud&logoColor=white)  
 - ![Oracle](https://img.shields.io/badge/Oracle%20Cloud-Data%20Science%20Professional-red?logo=oracle&logoColor=white)  
-- ![Cisco](https://img.shields.io/badge/Cisco-Data%20Analytics%20Essentials-blue?logo=cisco&logoColor=white)  
-- ![Infosys](https://img.shields.io/badge/Infosys%20Springboard-Data%20Science%20%7C%20SQL%20%7C%20Power%20BI-orange?logo=leanpub&logoColor=white)  
-- 🏆 Hackathons: BITM Hackathon + 2 Inter-college Hackathons  
+- ![Novitech](https://img.shields.io/badge/NoviTech%20R%26D-Data%20Analytics%20Masterclass-orange?logo=googlecloud&logoColor=white)  
+- ![Excel Training](https://img.shields.io/badge/Data%20Analytics-30%20Days%20MasterClass-blueviolet?logo=codersrank&logoColor=white)  
+- 🏆 **Hackathons:** BITM Hackathon + 2 Inter-college Hackathons    
 
 ---
 
 ## 📊 GitHub Stats  
-![](https://github-readme-stats.vercel.app/api?username=KShashikala10&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>  
-![](https://github-readme-streak-stats.herokuapp.com/?user=KShashikala10&theme=radical&hide_border=false)<br/>  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=KShashikala10&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)  
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KShashikala10&theme=tokyonight&show_icons=true&hide_border=false" height="160px"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KShashikala10&theme=tokyonight&hide_border=false" height="160px"/>
+</p>
 
 ---
 
 ## 🏆 GitHub Trophies  
-![](https://github-profile-trophy.vercel.app/?username=KShashikala10&theme=radical&no-frame=true&no-bg=false&margin-w=4)  
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=KShashikala10&theme=tokyonight&no-frame=true&margin-w=6" />
+</p>
 
 ---
 
 ## ✨ Fun Fact  
-💡 *“Data has a story to tell, and I love being its storyteller 📊✨”*  
+💡 *“Data always reveals patterns — it just needs the right eyes to see them.”*
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=KShashikala10&label=Profile%20Views&color=ff69b4&style=flat)  
-![KShashikala's Graph](https://github-readme-activity-graph.vercel.app/graph?username=KShashikala10&theme=radical)  
-```
+![Profile Views](https://komarev.com/ghpvc/?username=KShashikala10&label=Profile%20Views&color=00F0FF&style=flat)
